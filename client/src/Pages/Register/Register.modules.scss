@@ -1,0 +1,23 @@
+@import "../../index.scss";
+
+.register-form{
+    //background: url(../../Components/Assets/bg.webp) repeat;
+    
+    .register{
+        background-color: $white;
+        width: 40%;
+        transform: translateY(5%);
+        .fw-bolder{
+            color: #121b35;
+        }
+        form{
+            .form-control{
+                border: 2.5px solid #cbd5de;
+                &:focus{
+                    border: 2.5px solid $orang;
+                    transition: .3s linear;
+                }
+            }
+        }
+    }
+}

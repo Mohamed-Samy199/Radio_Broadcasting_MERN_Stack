@@ -1,0 +1,119 @@
+//@import url('https://fonts.googleapis.com/css2?family=Alegreya+Sans+SC:wght@300&family=Arimo:wght@400;500;600;700&family=Cairo:wght@200;300;400;500;600;700&family=Inconsolata:wght@500;600;800;900&family=Josefin+Sans:ital,wght@0,100;0,200;0,300;0,400;0,700;1,500&family=Lobster&family=Montserrat:wght@300;400;500&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&family=Orbitron:wght@600&family=PT+Serif+Caption&family=PT+Serif:wght@400;700&family=Poppins:ital,wght@0,200;0,300;0,400;0,500;1,100;1,600&family=Roboto+Flex:opsz,wght@8..144,200;8..144,300;8..144,400;8..144,500;8..144,600;8..144,700&family=Roboto:wght@300;400;500;700;900&family=Rubik&family=Xanh+Mono&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    list-style: none;
+    box-sizing: border-box;
+    transition: all .5s linear;
+}
+
+$orang : #20c997;
+$black : #1f2029;
+$light : #fff;
+$gray : #a5a2bb;
+$purple : #ef9145;
+$secondPurple : #bd92eb;
+$darkPurple : #3e1c63;
+$blue : #2575fc;
+$white : #fff;
+$secondWhite : #e9e5e5;
+$black2 :#111215;
+$backgroundLinear : linear-gradient(to right, $purple , $blue);
+
+
+:root {
+    --black: #1f2029;
+    --orange: #20c997;
+    --dark: #1b0f23;
+    --light: #fff;
+}
+
+
+body {
+    font-family: 'Cairo', sans-serif;
+    width: 100vw !important;
+    background: url(./Components/Assets/bg.webp) repeat;
+    padding-right: 0 !important;
+    background-color: #36454f;
+}
+
+::selection {
+    background-color: #fa9e52;
+}
+
+html {
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+html::-webkit-scrollbar,
+.offcanvas-body::-webkit-scrollbar {
+    width: .8rem;
+    background-color: $black;
+}
+
+html::-webkit-scrollbar-thumb,
+.offcanvas-body::-webkit-scrollbar-thumb {
+    background-color: $orang;
+    border-radius: 10px;
+}
+
+html::-webkit-scrollbar-track,
+.offcanvas-body::-webkit-scrollbar-track {
+    background-color: $black;
+}
+
+.form-control:focus {
+    box-shadow: none !important;
+    border: $orang;
+}
+
+input {
+    caret-color: $orang;
+    border: .2px solid $orang !important;
+}
+
+.main-btn{
+    border: 2px solid $orang;
+    border-radius: 8px;
+    //&:disabled {
+      //  background-color: #bd92eb !important;
+    //}
+
+   // &:hover {
+     //   background: $blue;
+    //}
+}
+
+.fw-bolder-color{
+    color: #d3dbf5 ;
+}
+.home-data{
+    a.active{
+        color: $orang;
+        background-color: $light;
+        border-radius: 12%;
+    }
+}
+.btn-close{
+    margin: 0 !important;
+}
+.audio-lists-panel-header-delete-btn{
+    display: none !important;
+}
+.modal-content{
+    //background-color: $secondWhite;
+    .modal-title{
+        //color: #353e5b;#1cf78d
+    }
+}
+
+#react-select-2-input, #react-select-4-input, #react-select-3-input{
+    grid-area: auto !important;
+    margin-right: -5px !important;
+    opacity: 0 !important;
+}
